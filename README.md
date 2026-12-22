@@ -13,11 +13,19 @@ LLM 에이전트(Claude, Codex 등)에 쓰는 스킬과 규칙 문서를 모아 
 | [xlsx-editor](https://github.com/exploration-labs/nates-substack-skills/tree/main/xlsx-editor) | 외부 | 기존 엑셀 수정 워크플로와 검증 체크리스트를 다룹니다. |
 | [processing-excel-files](https://github.com/zgldh/xlsx-populate-skill) | 외부 | xlsx-populate로 서식을 보존하며 엑셀을 수정합니다. (MIT) |
 
-## Metagenome / Microbiome
+## Omics
+
+### Metagenome / Microbiome
 
 | 이름 | 구분 | 설명 |
 |---|---|---|
 | [clinical-microbiome-agents-md](https://github.com/KitHubb/clinical-microbiome-agents-md) | 내 스킬 | 임상 마이크로바이옴 R 분석(phyloseq, tidyverse)용 AGENTS.md 하네스입니다. |
+
+### Transcriptome
+
+| 이름 | 구분 | 설명 |
+|---|---|---|
+| [clinical-bulk-RNA-agents-md](https://github.com/KitHubb/clinical-bulk-RNA-agents-md) | 내 스킬 | 임상 bulk RNA-seq downstream 분석(GSEA, ORA, 네트워크 등)용 AGENTS.md 하네스입니다. |
 
 ## 자동화
 
