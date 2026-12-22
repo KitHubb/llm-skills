@@ -3,7 +3,7 @@
 LLM 에이전트(Claude, Codex 등)에 쓰는 스킬과 규칙 문서를 모아 둔 저장소입니다.
 직접 만든 스킬은 `skills/`에 두고, 다른 저장소에 있는 스킬과 외부 스킬은 링크로만 정리합니다.
 
-- **구분**: `내 스킬` 직접 만든 스킬 · `외부` 다른 사람이 만든 스킬 · `기록` 스킬은 아니지만 관련된 저장소
+- **구분**: `내 스킬` 직접 만든 스킬 · `외부` 다른 사람이 만든 스킬
 
 ## 행정
 
@@ -23,7 +23,7 @@ LLM 에이전트(Claude, Codex 등)에 쓰는 스킬과 규칙 문서를 모아 
 
 | 이름 | 구분 | 설명 |
 |---|---|---|
-| [nextflow-study](https://github.com/KitHubb/nextflow-study) | 기록 | Hello Nextflow 공식 트레이닝 학습 기록입니다. |
+| [agent_for_nextflow](https://github.com/KitHubb/agent_for_nextflow) | 내 스킬 | 연구실 Nextflow DSL2 파이프라인 구축·유지보수용 Codex AGENTS.md 가이드입니다. |
 
 ## 기타
 
