@@ -3,7 +3,7 @@
 LLM 에이전트(Claude, Codex 등)에 쓰는 스킬과 규칙 문서를 모아 둔 저장소입니다.
 직접 만든 스킬은 `skills/`에 두고, 다른 저장소에 있는 스킬과 외부 스킬은 링크로만 정리합니다.
 
-- **구분**: `내 스킬` 직접 만든 스킬 · `외부` 다른 사람이 만든 스킬
+- **구분**: `내 스킬` 직접 만든 스킬, `외부` 다른 사람이 만든 스킬
 
 ## 행정
 
@@ -12,7 +12,7 @@ LLM 에이전트(Claude, Codex 등)에 쓰는 스킬과 규칙 문서를 모아 
 | XLSX, XLSM, CSV, TSV | [xlsx (Anthropic)](https://github.com/anthropics/skills/tree/main/skills/xlsx) | 외부 | 엑셀 출력 요구사항, 수식 재계산, openpyxl 주의사항을 다룹니다. |
 | XLSX | [xlsx-editor](https://github.com/exploration-labs/nates-substack-skills/tree/main/xlsx-editor) | 외부 | 기존 엑셀 수정 워크플로와 검증 체크리스트를 다룹니다. |
 | XLSX | [processing-excel-files](https://github.com/zgldh/xlsx-populate-skill) | 외부 | xlsx-populate로 서식을 보존하며 엑셀을 수정합니다. (MIT) |
-| 공문서 (한국어 글) | [korean-humanizer (im-not-ai)](https://github.com/epoko77-ai/im-not-ai) | 외부 | AI가 쓴 한국어 글을 사실·수치는 그대로 두고 문체·표현만 자연스럽게 다듬습니다. (MIT) |
+| 공문서 (한국어 글) | [korean-humanizer (im-not-ai)](https://github.com/epoko77-ai/im-not-ai) | 외부 | AI가 쓴 한국어 글을 사실과 수치는 그대로 두고 문체와 표현만 자연스럽게 다듬습니다. (MIT) |
 | 공문서 (한국어 글) | [dedot](https://github.com/LilMGenius/paperthin/tree/main/skills/depth/dedot) | 외부 | 한국어 글의 가운뎃점(·)을 하나씩 검토하고, 고쳐야 할 곳에만 대체안을 제안합니다. (MIT) |
 
 ## Omics
@@ -33,7 +33,7 @@ LLM 에이전트(Claude, Codex 등)에 쓰는 스킬과 규칙 문서를 모아 
 
 | 이름 | 구분 | 설명 |
 |---|---|---|
-| [agent_for_nextflow](https://github.com/KitHubb/agent_for_nextflow) | 내 스킬 | 연구실 Nextflow DSL2 파이프라인 구축·유지보수용 Codex AGENTS.md 가이드입니다. |
+| [agent_for_nextflow](https://github.com/KitHubb/agent_for_nextflow) | 내 스킬 | 연구실 Nextflow DSL2 파이프라인 구축 및 유지보수용 Codex AGENTS.md 가이드입니다. |
 
 ## 기타
 
